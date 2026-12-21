@@ -1,0 +1,26 @@
+# Budget Protein Kitchen
+
+> Cheap, high-protein bean dinners and weeknight meal prep built from simple pantry staples.
+
+Budget Protein Kitchen shares research-based, pantry-first recipes and weekly meal-prep templates focused on beans, lentils, eggs, and affordable protein.
+
+## Categories
+- Bean Recipes for Budget Dinners: /category/bean-recipes-for-budget-dinners
+- High-Protein Meal Prep on a Budget: /category/high-protein-meal-prep-on-a-budget
+- January Healthy Meal Plans: /category/january-healthy-meal-plans
+- One-Skillet Weeknight Dinners: /category/one-skillet-weeknight-dinners
+- Pantry Staples & Grocery Lists: /category/pantry-staples-grocery-lists
+
+## Articles
+- Pizza Beans Recipe (One Skillet, Budget Dinner): /posts/pizza-beans-recipe-one-skillet-budget-dinner
+- Creamy Miso Butter Beans Meal Prep: /posts/creamy-miso-butter-beans-meal-prep
+- 7 Pantry Bean Dinners for January: /posts/7-pantry-bean-dinners-for-january
+- High-Protein Bean Recipes for Meal Prep: /posts/high-protein-bean-recipes-for-meal-prep
+- Black Bean Hummus + 4 Easy Bean Dips: /posts/black-bean-hummus-4-easy-bean-dips
+- Red Beans and Rice Budget Meal Prep: /posts/red-beans-and-rice-budget-meal-prep
+- $50 Weekly Meal Prep With Beans and Eggs: /posts/50-weekly-meal-prep-with-beans-and-eggs
+- Tangy Tomatillo Salsa Chicken Bowls: /posts/tangy-tomatillo-salsa-chicken-bowls
+- Coconut Water Matcha + Hydration Drink Ideas: /posts/coconut-water-matcha-hydration-drink-ideas
+- Freezer Bean Soups for Busy Weeks: /posts/freezer-bean-soups-for-busy-weeks
+- Cheap High-Protein Breakfasts for Busy Mornings: /posts/cheap-high-protein-breakfasts-for-busy-mornings
+- One-Pot Lentil Soup for Meal Prep: /posts/one-pot-lentil-soup-for-meal-prep
