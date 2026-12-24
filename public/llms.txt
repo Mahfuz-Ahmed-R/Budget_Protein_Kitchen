@@ -1,4 +1,4 @@
-# Budget Protein Kitchen
+﻿# Budget Protein Kitchen
 
 > Cheap, high-protein bean dinners and weeknight meal prep built from simple pantry staples.
 
@@ -24,3 +24,8 @@ Budget Protein Kitchen shares research-based, pantry-first recipes and weekly me
 - Freezer Bean Soups for Busy Weeks: /posts/freezer-bean-soups-for-busy-weeks
 - Cheap High-Protein Breakfasts for Busy Mornings: /posts/cheap-high-protein-breakfasts-for-busy-mornings
 - One-Pot Lentil Soup for Meal Prep: /posts/one-pot-lentil-soup-for-meal-prep
+
+## Sitemap & Feed
+- [XML Sitemap](https://budget-protein-kitchen.pages.dev/sitemap.xml)
+- [RSS Feed](https://budget-protein-kitchen.pages.dev/feed.xml)
+
